@@ -1,0 +1,35 @@
+Configuración óptima: skiprows=0
+
+Lista de columnas:
+1. Unnamed: 0
+2. Unnamed: 1
+3. Unnamed: 2
+4. Unnamed: 3
+5. Indice de Frecuencia y Severidad de Accidentes de Trabajo
+6. Unnamed: 5
+7. Unnamed: 6
+8. Unnamed: 7
+9. Unnamed: 8
+10. Unnamed: 9
+11. Unnamed: 10
+12. Unnamed: 11
+13. Unnamed: 12
+14. Unnamed: 13
+15. Unnamed: 14
+16. Unnamed: 15
+17. Unnamed: 16
+18. Unnamed: 17
+19. Unnamed: 18
+20. Unnamed: 19
+21. Unnamed: 20
+22. Unnamed: 21
+23. Unnamed: 22
+24. Unnamed: 23
+25. Unnamed: 24
+26. Unnamed: 25
+27. Unnamed: 26
+28. Unnamed: 27
+29. Unnamed: 28
+30. Fecha: 20/08/2025        Pag.:  1 de 1
+31. Unnamed: 30
+32. Unnamed: 31
